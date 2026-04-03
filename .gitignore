@@ -81,6 +81,9 @@
 !/rms/
 !/renderdoc/
 !/cloudcompare/
+!/spotify/
+!/obsidian/
+!/mail/
 
 # Step 5: Inside each software dir, ignore everything (including dotfiles)
 /gimp/*
@@ -137,6 +140,12 @@
 /renderdoc/.*
 /cloudcompare/*
 /cloudcompare/.*
+/spotify/*
+/spotify/.*
+/obsidian/*
+/obsidian/.*
+/mail/*
+/mail/.*
 
 # Step 6: ...except agent-harness/
 !/gimp/agent-harness/
@@ -168,6 +177,9 @@
 !/rms/agent-harness/
 !/renderdoc/agent-harness/
 !/cloudcompare/agent-harness/
+!/spotify/agent-harness/
+!/obsidian/agent-harness/
+!/mail/agent-harness/
 
 # Step 7: Ignore build artifacts within allowed dirs
 **/__pycache__/
