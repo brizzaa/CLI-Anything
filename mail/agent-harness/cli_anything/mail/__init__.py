@@ -1,0 +1,3 @@
+"""cli-anything-mail — Apple Mail CLI harness."""
+
+__version__ = "1.0.0"
